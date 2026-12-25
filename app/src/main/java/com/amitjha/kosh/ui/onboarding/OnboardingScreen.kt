@@ -211,7 +211,7 @@ private fun Welcome(onNext: () -> Unit) {
         Spacer(Modifier.weight(0.6f))
         KoshLogo(size = 108.dp)
         Spacer(Modifier.height(24.dp))
-        Text("Welcome to Kosh", style = KoshText.screenTitle, textAlign = TextAlign.Center)
+        Text("Welcome to Pocket flow", style = KoshText.screenTitle, textAlign = TextAlign.Center)
         Spacer(Modifier.height(8.dp))
         Text("Your expenses, income, cards and investments in one private place.",
             style = MaterialTheme.typography.bodyLarge, color = KoshTheme.colors.subtleText, textAlign = TextAlign.Center)
